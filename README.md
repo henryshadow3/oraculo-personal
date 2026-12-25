@@ -30,3 +30,7 @@ Te va a hacer unas once preguntas, una por una, y arma lo demás contigo. Si usa
 
 Probada en Linux. En Mac y Windows debería funcionar, pero todavía no se ha probado: si algo falla, abre un *issue* y cuéntalo,
 sin pegar textos privados.
+
+## Licencia
+
+[MIT](LICENSE): puedes usarla, cambiarla y compartirla, conservando el crédito a Enrique Sombra.
