@@ -1,0 +1,13 @@
+{
+  "nombre": "Ana",
+  "nombre_oraculo": "Sibila",
+  "busca": "leer mis sueños y estudiar",
+  "carpeta_libros": "~/Oraculo/Libros",
+  "carpeta_bitacoras": "~/Oraculo/Bitacoras",
+  "carpeta_suenos": "~/Oraculo/Suenos",
+  "tradiciones": ["Cábala", "Taoísmo", "Mística cristiana"],
+  "tradicion_de_casa": "",
+  "lugar_ciencia": "material",
+  "lectura_suenos": "palabras",
+  "metodo": "acto"
+}
